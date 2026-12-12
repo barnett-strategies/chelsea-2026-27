@@ -55,8 +55,16 @@ When found, in fixtures.json for that fixture:
 - set lineupStatus to "confirmed"
 - replace lineupXI with the real XI as [{"pos","name","stat"}] objects, carrying
   over each player's existing "stat" value where the player was already in the
-  projection; fill any new player's stat per the key-stats rules in task-prompt.md
+  projection; fill any new player's stat per the key-stats rules in task-prompt.md. Every bench name also needs a players.json record — node generate.js warns loudly about any name it cannot find, and those rows render with em dashes. Add missing players before committing.
 - set lineupConfirmedAt to the current time, e.g. "1:05 PM CT"
+- SET lineupSubs: the named bench from the same official team sheet, as a list of
+  {"name": "..."} objects in the order the sheet lists them. NO "pos" field —
+  we do not know what position a substitute will end up playing, and the
+  substitutes page deliberately omits match position for that reason.
+  Only the ONE official source counts, same rule as the XI. If the sheet does
+  not name a bench, leave lineupSubs empty rather than guessing.
+  This is the ONLY run that fills lineupSubs. The earlier prep runs must not
+  attempt it — the bench does not exist until the team sheet drops.
 - set lineupSource to where you saw it
 - set lastUpdated with date and time
 - write a lineupNote flagging what differs from the projection (formation change,

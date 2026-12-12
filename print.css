@@ -61,3 +61,8 @@ td.p-ks .lbl{ display:block; font-size:6.5pt; color:#666; text-transform:upperca
   font:inherit; padding:6pt 14pt; border:1.5pt solid #111; background:#111; color:#fff; cursor:pointer;
 }
 @media print { .noprint{ display:none !important; } }
+
+/* second sheet: substitutes */
+.sheet{page-break-after:always; break-after:page}
+.sheet:last-of-type{page-break-after:auto; break-after:auto}
+.sheet.subs .ph h1{font-size:14pt}

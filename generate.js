@@ -388,13 +388,15 @@ function printPage(fx){
     ? `Premier League 2026/27 &middot; ${fx.roundLabel}`
     : `${fx.competition} 2026/27 &middot; ${fx.roundLabel}`;
 
-  const rows = xi.map(p => {
+  const dash = '&mdash;';
+  // showPos=false for substitutes: we do not know what position they will play,
+  // so the match-position column and the per-row pos label are omitted.
+  const buildRows = (list, showPos) => list.map(p => {
     const r = playerByName(p.name) || {};
     const [statVal, statLabel] = String(r.stat || '').split('|');
-    const dash = '&mdash;';
     return `      <tr>
-        <td class="p-no">${r.number && r.number !== 'TBC' ? r.number : '&ndash;'}<small>${p.pos || ''}</small></td>
-        <td class="p-name"><b>${p.name}</b><span>${r.position || p.pos || ''}</span></td>
+        <td class="p-no">${r.number && r.number !== 'TBC' ? r.number : '&ndash;'}${showPos ? `<small>${p.pos || ''}</small>` : ''}</td>
+        <td class="p-name"><b>${p.name}</b><span>${showPos ? (r.position || p.pos || '') : (r.position || '')}</span></td>
         <td>${r.country || dash}</td>
         <td>${clip(r.atChelsea, 58) || dash}</td>
         <td>${clip(r.previously, 62) || dash}</td>
@@ -402,6 +404,10 @@ function printPage(fx){
         <td class="p-ks">${statVal ? `${statLabel ? `<span class="lbl">${statLabel}</span>` : ''}${statVal}` : dash}</td>
       </tr>`;
   }).join('\n');
+
+  const rows = buildRows(xi, true);
+  const subs = fx.lineupSubs || [];
+  const subRows = subs.length ? buildRows(subs, false) : '';
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -442,9 +448,37 @@ ${rows}
       : `Projection only — the official XI is published 60&ndash;75 minutes before kickoff.`}
     ${fx.lastUpdated ? `Last updated ${fx.lastUpdated}.` : ''}
     chelsea-fc-2026-27.netlify.app</p>
+</div>
+${subRows ? `
+<div class="sheet subs">
+  <div class="ph">
+    <p class="comp">${compLine}</p>
+    <h1>${vs} &mdash; substitutes</h1>
+    <p class="meta">${fx.venue}, ${fx.venueCity} &middot; ${prettyDate(fx.date)} &middot; Kickoff ${fx.kickoffCT !== 'TBD' ? fx.kickoffCT + ' Central' : 'TBD'}</p>
+    <span class="status">Named bench &middot; ${subs.length} players</span>
+  </div>
+
+  <table>
+    <colgroup>
+      <col class="c-no"><col class="c-pl"><col class="c-fr"><col class="c-ch">
+      <col class="c-pv"><col class="c-st"><col class="c-ks">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>No.</th><th>Player</th><th>From</th><th>At Chelsea</th>
+        <th>Previously</th><th>Playing style</th><th>Key stats</th>
+      </tr>
+    </thead>
+    <tbody>
+${subRows}
+    </tbody>
+  </table>
+
+  <p class="pfoot">Bench as named on the official team sheet${fx.lineupConfirmedAt ? `, ${fx.lineupConfirmedAt}` : ''}. Match position is not shown &mdash; it depends on when and where they come on.
+    chelsea-fc-2026-27.netlify.app</p>
+</div>` : ''}
 
   <div class="noprint"><button onclick="window.print()">Print / Save as PDF</button></div>
-</div>
 </body>
 </html>
 `;
