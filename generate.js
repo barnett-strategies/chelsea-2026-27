@@ -354,6 +354,24 @@ if (blobOffenders.length){
 
 fs.writeFileSync('index.html', homePage());
 console.log('Generated', fixtures.length - 1, 'template pages + index.html');
+// Duplicate squad numbers among CURRENT players (departed ones keep their old
+// number so historical teamsheets still render correctly, and are skipped here).
+{
+  const byNum = {};
+  for (const p of squad){
+    if (p.departed) continue;
+    const n = p.number;
+    if (!n || n === 'TBC') continue;
+    (byNum[n] = byNum[n] || []).push(p.name);
+  }
+  const clashes = Object.entries(byNum).filter(([, names]) => names.length > 1);
+  if (clashes.length){
+    console.log('\n*** WARNING: duplicate squad numbers in the current squad:');
+    for (const [n, names] of clashes) console.log(`      #${n}: ${names.join(', ')}`);
+    console.log('*** One of them has probably changed number or left. Fix players.json.\n');
+  }
+}
+
 if (missingPlayers.size){
   console.log('\n*** WARNING: no players.json record for: ' + [...missingPlayers].join(', '));
   console.log('*** Those rows rendered with em dashes. Add them to players.json.\n');

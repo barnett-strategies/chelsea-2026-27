@@ -20,7 +20,8 @@
       "atChelsea": "Since Aug 2023 — 4th season",
       "previously": "Brighton; Rochdale & Forest Green (loans); Levante academy",
       "style": "At 6 ft 5 in he fills the goal and is a genuinely good shot-stopper on his day, but he is the squad's most argued-over starter after repeated errors in distribution and decision-making.",
-      "stat": "9 clean sheets, 32 apps|2025–26, Chelsea"
+      "stat": "9 clean sheets, 32 apps|2025–26, Chelsea",
+      "departed": true
     },
     {
       "name": "Mike Penders",
@@ -225,7 +226,8 @@
       "atChelsea": "Since June 2025, £30m from Ipswich Town",
       "previously": "Ipswich Town; Manchester City academy; loans at Stoke and Preston",
       "style": "Physical, direct centre-forward who runs the channels and occupies centre-backs.",
-      "stat": ""
+      "stat": "",
+      "departed": true
     },
     {
       "name": "Jamie Gittens",
@@ -249,7 +251,7 @@
     },
     {
       "name": "Danny Welbeck",
-      "number": "TBC",
+      "number": "18",
       "position": "Centre-forward",
       "country": "England",
       "atChelsea": "2026",
