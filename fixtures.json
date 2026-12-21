@@ -1568,20 +1568,79 @@
     "oddsDraw": "+280",
     "oddsOpp": "+240",
     "notes": "Monday-night game at Stamford Bridge, moved for TV to 8:00 PM UK, which is 2:00 PM Central / 3:00 PM Eastern. Live on USA Network in the US (Universo and Telemundo in Spanish). Last home game before the festive run of away trips to Coventry and Ipswich. The market has it close: Chelsea narrow favourites.",
-    "lineupStatus": "unknown",
-    "lineupXI": [],
-    "lineupSource": null,
+    "lineupStatus": "projected",
+    "lineupXI": [
+      {
+        "pos": "GK",
+        "name": "Emiliano Martínez",
+        "stat": "95 saves, 32 apps (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "RB",
+        "name": "Marco Palestra",
+        "stat": "37 Serie A apps, 4 assists (2025-26, Cagliari, loan)"
+      },
+      {
+        "pos": "CB",
+        "name": "Levi Colwill",
+        "stat": "4 apps (2025-26, Chelsea) — ACL layoff"
+      },
+      {
+        "pos": "CB",
+        "name": "Josh Acheampong",
+        "stat": ""
+      },
+      {
+        "pos": "LB",
+        "name": "Pep Chavarría",
+        "stat": "33 La Liga apps, 2 assists (2025-26, Rayo Vallecano)"
+      },
+      {
+        "pos": "CM",
+        "name": "Moisés Caicedo",
+        "stat": "76 tackles, 33 apps (2025-26, Chelsea, PL)"
+      },
+      {
+        "pos": "CM",
+        "name": "Roméo Lavia",
+        "stat": "12 apps, 4 starts (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Morgan Rogers",
+        "stat": "10 goals, 6 assists (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "AM",
+        "name": "Cole Palmer",
+        "stat": "10 goals, 1 assist (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Pedro Neto",
+        "stat": "5 goals, 6 assists (2025-26, Chelsea)"
+      },
+      {
+        "pos": "ST",
+        "name": "Danny Welbeck",
+        "stat": "14 goals, 40 apps (2025-26, Brighton)"
+      }
+    ],
+    "lineupSource": "Projection: Alonso presser 17 Dec, plus matching predicted XIs from The False 9 (20 Dec) and The Football Faithful (21 Dec). Seen 8:41 AM CT 21 Dec.",
     "lineupNote": null,
-    "lastUpdated": "December 18, 2026",
+    "lastUpdated": "December 21, 2026, 8:41 AM CT",
     "lineupConfirmedAt": null,
     "lastBriefingSent": "2026-12-18",
     "competition": "Premier League",
     "roundLabel": "Matchweek 16",
-    "researchLog": "18 Dec 2026, 8:00 AM CT (Mac clock CST, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. No XI check scheduled yet (outside the 48h window). **Briefing sent** to both numbers (exit 0 each). It says the XI is waiting on the presser.\n\n**XI still not projected.** The Squawka 21-12-26 preview, read through a WebSearch summary, again repeats the GW15 confirmed XI with no stated basis. That's the same reading as 17 Dec, so it's not enough for a projection. An 'injury boost' search returned 2024-25 and 2025-26 items (Delap, Nkunku, Badiashile, all stale) and was ignored. The search summaries also carried recent results, which were deliberately not recorded. **Next pass: the Alonso presser (expect Sat 19 or Sun 20 Dec) is the basis for the projection.**\n\n17 Dec 2026, 9:00 AM CT (Mac clock CST, checked with `date`), PREP pass, 4 days out. **US channel: USA Network.** Sources: Live Soccer TV match page (Mon 21/12, Stamford Bridge; also lists Universo, Telemundo, SiriusXM FC, and no Peacock listing); ESPN Chelsea fixtures page (TV 'USA Net/Universo'); thesportscast.net (14 Dec 2026).\n\n**Odds: DraftKings via ESPN match page** (gameId 401879202, printed 8:00 PM, 21 Dec 2026, Stamford Bridge): Chelsea +100 (opened -105), Draw +280 (opened +275), Villa +240. Removing the bookmaker's margin from the 105.7% total gives 47 / 25 / 28. Cross-checks: GidStats shows Kalshi and Polymarket US both at 47.1 / 25.5 / 27.4, with the margin removed. Both read identically, so they're probably one feed and count as one reading. Wincomparator lists 1xbet best prices at 1.91 / 4.16 / 4.00, roughly 52 / 24 / 25 after removing the margin. Its own '22% Chelsea' algorithm figure contradicts its prices, so it was ignored. Three readings agree within about 5 points. Oddsportal, Oddspedia, Oddslot and Polymarket direct all reset the connection.\n\n**XI not projected.** The only predicted XI is a WebSearch summary of a Squawka preview (page 403'd). It repeated last week's confirmed XI exactly, with no stated basis. The pre-match press conference has not happened yet (expect Sat 19 or Sun 20 Dec), so the next pass should start from that. Squawka, Archyde and LegionReport previews all 403'd. **Sourcing trap:** search results for this fixture are dominated by the 27 Dec 2025 Chelsea v Villa game (SI, Goal, Fox, RotoWire 'GW18'). starting11.com still shows the old Sat 19 Dec 3pm date. Search summaries and the ESPN match page also carry recent-form results, which were deliberately not recorded.\n\n15 Dec 2026, 8:00 AM CT: **date corrected from Sat 19 Dec to Mon 21 Dec, kickoff 20:00 GMT / 2:00 PM CT.** Basis: the club's own match URL is dated 2026-12-21 (chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21; the page itself is JS-rendered and shows no details), how2london (30 Nov 2026, cites the Premier League fixture list) gives Monday 21 December at 8pm, and Evening Standard, SI and The Athletic (4-11 Dec) already agreed on the 21st per the entry below. UK clocks are on GMT and the US on CST, so 20:00 UK is 2:00 PM CT. US channel not yet listed; odds and projected XI not attempted because the match is 6 days out.\n\n11 Dec 2026 (logged from the GW15 pass, fields NOT changed): **this fixture's date is probably wrong.** Evening Standard (11 Dec 2026), SI/Grey Whitebloom (5 Dec 2026, 'Monday, Dec. 21'), Roundtable (5 Dec 2026) and The Athletic via All Football (4-5 Dec) all put Chelsea v Aston Villa at Stamford Bridge on **Monday 21 December**, not Saturday 19th. A search summary said 8 PM UK on Sky, possibly back to Sat 19th 'dependent upon EFL Cup participation'. That outlet was not traced and the SI 'festive fixtures' hit is the 2025-26 season, so the kickoff is unverified. chelseafc.com 'four chelsea december fixtures moved for tv' needs a login. **Next pass: verify the date and kickoff at a first-hand source and correct date/day/kickoff.**",
+    "researchLog": "21 Dec 2026, 8:41 AM CT (Mac clock is **EST**, checked with `date`), PREP pass, matchday, more than 5 hours before kickoff. Token OK to 2027-05-30. **XI projected**, but not confirmed (too early).\n\n**Scheduler bug found and fixed.** The Mac was on Eastern, and schedule-lineup-check.py treated kickoffCT as local time. The T-55 and T-40 jobs were set for 13:05 and 13:20 EST, which is 12:05 and 12:20 CT (T-115 and T-100), before any team sheet. The script now converts Central to the local zone. The jobs were re-armed for 14:05 and 14:20 EST (1:05 and 1:20 PM CT), and the plist was verified.\n\n**Projection basis.** Alonso's Thursday 17 Dec presser, read via Sports Mole (Darren Plant, 17 Dec), The False 9 (Arjun Rao, 17 Dec) and Dave.Sport (19 Dec). Two dated predicted XIs agree player for player: The False 9 lineups page (Arjun Rao, printed 20 Dec, URL says 21 Dec) and The Football Faithful (Ayoob Rahman, 21 Dec). Both name Alonso as manager, so this is the current season.\n\n**Rejected or not read.**\n- The Football Faithful betting-widget XI (3-4-2-1, Lacroix in, no striker, Gittens listed absent, Emegha omitted) contradicts that site's own written preview.\n- The Evening Standard and USA TODAY predicted-XI pages could not be fetched (host blocked).\n- The Yahoo/SB Nation preview misdates the match as Mon 22 Dec. Monday is the 21st, so that error was ignored.\n\n**Flag for the GW17 run.** Sports Mole (17 Dec) gives Coventry away as **December 27**, but fixtures.json has 2026-12-26. Verify the date and kickoff before prepping GW17.\n\nWelbeck stat reused from the GW14 entry ('14 goals, 40 apps (2025-26, Brighton)'). Search summaries carried recent results, and none were recorded.\n\n18 Dec 2026, 8:00 AM CT (Mac clock CST, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. No XI check scheduled yet (outside the 48h window). **Briefing sent** to both numbers (exit 0 each). It says the XI is waiting on the presser.\n\n**XI still not projected.** The Squawka 21-12-26 preview, read through a WebSearch summary, again repeats the GW15 confirmed XI with no stated basis. That's the same reading as 17 Dec, so it's not enough for a projection. An 'injury boost' search returned 2024-25 and 2025-26 items (Delap, Nkunku, Badiashile, all stale) and was ignored. The search summaries also carried recent results, which were deliberately not recorded. **Next pass: the Alonso presser (expect Sat 19 or Sun 20 Dec) is the basis for the projection.**\n\n17 Dec 2026, 9:00 AM CT (Mac clock CST, checked with `date`), PREP pass, 4 days out. **US channel: USA Network.** Sources: Live Soccer TV match page (Mon 21/12, Stamford Bridge; also lists Universo, Telemundo, SiriusXM FC, and no Peacock listing); ESPN Chelsea fixtures page (TV 'USA Net/Universo'); thesportscast.net (14 Dec 2026).\n\n**Odds: DraftKings via ESPN match page** (gameId 401879202, printed 8:00 PM, 21 Dec 2026, Stamford Bridge): Chelsea +100 (opened -105), Draw +280 (opened +275), Villa +240. Removing the bookmaker's margin from the 105.7% total gives 47 / 25 / 28. Cross-checks: GidStats shows Kalshi and Polymarket US both at 47.1 / 25.5 / 27.4, with the margin removed. Both read identically, so they're probably one feed and count as one reading. Wincomparator lists 1xbet best prices at 1.91 / 4.16 / 4.00, roughly 52 / 24 / 25 after removing the margin. Its own '22% Chelsea' algorithm figure contradicts its prices, so it was ignored. Three readings agree within about 5 points. Oddsportal, Oddspedia, Oddslot and Polymarket direct all reset the connection.\n\n**XI not projected.** The only predicted XI is a WebSearch summary of a Squawka preview (page 403'd). It repeated last week's confirmed XI exactly, with no stated basis. The pre-match press conference has not happened yet (expect Sat 19 or Sun 20 Dec), so the next pass should start from that. Squawka, Archyde and LegionReport previews all 403'd. **Sourcing trap:** search results for this fixture are dominated by the 27 Dec 2025 Chelsea v Villa game (SI, Goal, Fox, RotoWire 'GW18'). starting11.com still shows the old Sat 19 Dec 3pm date. Search summaries and the ESPN match page also carry recent-form results, which were deliberately not recorded.\n\n15 Dec 2026, 8:00 AM CT: **date corrected from Sat 19 Dec to Mon 21 Dec, kickoff 20:00 GMT / 2:00 PM CT.** Basis: the club's own match URL is dated 2026-12-21 (chelseafc.com/en/match/chelsea-vs-aston-villa-english-premier-league-2026-12-21; the page itself is JS-rendered and shows no details), how2london (30 Nov 2026, cites the Premier League fixture list) gives Monday 21 December at 8pm, and Evening Standard, SI and The Athletic (4-11 Dec) already agreed on the 21st per the entry below. UK clocks are on GMT and the US on CST, so 20:00 UK is 2:00 PM CT. US channel not yet listed; odds and projected XI not attempted because the match is 6 days out.\n\n11 Dec 2026 (logged from the GW15 pass, fields NOT changed): **this fixture's date is probably wrong.** Evening Standard (11 Dec 2026), SI/Grey Whitebloom (5 Dec 2026, 'Monday, Dec. 21'), Roundtable (5 Dec 2026) and The Athletic via All Football (4-5 Dec) all put Chelsea v Aston Villa at Stamford Bridge on **Monday 21 December**, not Saturday 19th. A search summary said 8 PM UK on Sky, possibly back to Sat 19th 'dependent upon EFL Cup participation'. That outlet was not traced and the SI 'festive fixtures' hit is the 2025-26 season, so the kickoff is unverified. chelseafc.com 'four chelsea december fixtures moved for tv' needs a login. **Next pass: verify the date and kickoff at a first-hand source and correct date/day/kickoff.**",
     "lineupSubs": [],
     "fairChe": 47,
     "fairDraw": 25,
-    "fairOpp": 28
+    "fairOpp": 28,
+    "reportTeamNews": "**Emmanuel Emegha** is out for a few weeks with the hamstring problem that forced him off at the Etihad. Alonso said on Thursday that they were still waiting on the definitive diagnosis.\n\n**Moisés Caicedo** played through a knock in Manchester and is fit. Alonso said \"he is okay for Monday\".\n\n**João Pedro** (thigh) is back in training after three good days at Cobham, his first since October. Alonso is optimistic, but every preview has him on the bench at best.\n\n**Reece James** (knee), **Jorrel Hato** (back) and **Aarón Anselmino** (thigh) remain out. A January return is reported for James, but Alonso has not committed to a date.",
+    "reportTactical": "Expect the same **4-2-3-1** and the same back five as at the Etihad: **Martínez**; **Palestra**, **Colwill**, **Acheampong**, **Chavarría**.\n\n**Caicedo and Lavia** stay as the double pivot behind **Rogers, Palmer and Neto**. The two previews name the same three attackers but disagree on who plays which side.\n\nThe one forced change is up front, where **Danny Welbeck** replaces the injured Emegha. That makes it a hold-up and link-play role rather than runs in behind. **This is a projection**: if João Pedro is passed fit to start, he is the likeliest swap for Welbeck.",
+    "reportWatch": "**Colwill and Neto are both on four yellows.** A fifth booking means a one-match ban, and the next match is Coventry away. Alonso said \"we have a word, but sometimes it's difficult to control\".\n\n**Whether João Pedro makes the bench**, and how long he gets. This would be his first involvement since October.\n\n**Welbeck leading the line** against a Villa side that the market rates as near-equal. He started against Liverpool in GW14, so this is his job back while Emegha is out."
   },
   {
     "gw": 17,
