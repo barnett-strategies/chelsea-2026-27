@@ -13,13 +13,20 @@ than relying on a morning run that would already be too late.
 """
 import json, os, re, subprocess, sys
 from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+CENTRAL = ZoneInfo("America/Chicago")
 
 REPO = "/Users/christopherbarnett/Projects/chelsea-2026-27"
 AGENTS = os.path.expanduser("~/Library/LaunchAgents")
 LABEL = "com.barnett.chelsea-lineup"
 
 def parse_kickoff(fx):
-    """Return datetime of kickoff in local (Central) time, or None."""
+    """Return kickoff as a naive datetime in the Mac's LOCAL time, or None.
+
+    kickoffCT is Central, but launchd fires on the Mac's local clock. When the
+    Mac was on Pacific (Oct 2026) and Eastern (Dec 2026), treating CT as local
+    made both checks fire at the wrong time, so convert explicitly."""
     ct = (fx.get("kickoffCT") or "").strip()
     if not ct or ct.upper() == "TBD":
         return None
@@ -33,7 +40,8 @@ def parse_kickoff(fx):
         d = datetime.strptime(fx["date"], "%Y-%m-%d")
     except Exception:
         return None
-    return d.replace(hour=hh, minute=mm)
+    ko = d.replace(hour=hh, minute=mm, tzinfo=CENTRAL)
+    return ko.astimezone().replace(tzinfo=None)
 
 PLIST = """<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -110,9 +118,11 @@ def main():
     label = (f"GW{fx['gw']}" if fx.get("gw")
              else f"{fx.get('competition','Cup')} {fx.get('roundLabel','')}".strip())
     print(f"Scheduled official-XI checks for {label} vs {fx['opponent']}")
-    print(f"  kickoff : {ko:%a %b %d %I:%M %p} CT")
+    tz = datetime.now().astimezone().tzname()
+    ct = lambda t: t.astimezone().astimezone(CENTRAL)
+    print(f"  kickoff : {ct(ko):%a %b %d %I:%M %p} CT  (Mac clock is {tz})")
     for _, _, c, off in scheduled:
-        print(f"  check   : {c:%a %b %d %I:%M %p} CT  (T-{off})")
+        print(f"  check   : {ct(c):%a %b %d %I:%M %p} CT = {c:%I:%M %p} {tz}  (T-{off})")
 
 if __name__ == "__main__":
     main()
