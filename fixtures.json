@@ -1657,20 +1657,79 @@
     "oddsDraw": "+330",
     "oddsOpp": "+370",
     "notes": "Moved off Boxing Day to Sunday 27 Dec, 2:00 PM UK, which is 8:00 AM Central / 9:00 AM Eastern. Live on USA Network in the US (Telemundo in Spanish). Frank Lampard's newly promoted Coventry host Chelsea, their first league meeting in 25 years. Chelsea are clear favourites in the market.",
-    "lineupStatus": "unknown",
-    "lineupXI": [],
-    "lineupSource": null,
+    "lineupStatus": "projected",
+    "lineupXI": [
+      {
+        "pos": "GK",
+        "name": "Emiliano Martínez",
+        "stat": "95 saves, 32 apps (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "RB",
+        "name": "Marco Palestra",
+        "stat": "37 Serie A apps, 4 assists (2025-26, Cagliari, loan)"
+      },
+      {
+        "pos": "CB",
+        "name": "Josh Acheampong",
+        "stat": "30 apps, 2 goals (2025-26, Chelsea)"
+      },
+      {
+        "pos": "CB",
+        "name": "Maxence Lacroix",
+        "stat": "35 apps (all starts), 11 clean sheets (2025-26, Crystal Palace)"
+      },
+      {
+        "pos": "LB",
+        "name": "Pep Chavarría",
+        "stat": "33 La Liga apps, 2 assists (2025-26, Rayo Vallecano)"
+      },
+      {
+        "pos": "CM",
+        "name": "Moisés Caicedo",
+        "stat": "76 tackles, 33 apps (2025-26, Chelsea, PL)"
+      },
+      {
+        "pos": "CM",
+        "name": "Roméo Lavia",
+        "stat": "12 apps, 4 starts (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Morgan Rogers",
+        "stat": "10 goals, 6 assists (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "AM",
+        "name": "Cole Palmer",
+        "stat": "10 goals, 1 assist (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Pedro Neto",
+        "stat": "5 goals, 6 assists (2025-26, Chelsea)"
+      },
+      {
+        "pos": "ST",
+        "name": "João Pedro",
+        "stat": "15 goals, 5 assists (2025-26, Chelsea, PL)"
+      }
+    ],
+    "lineupSource": "Projection: Alonso presser 23 Dec, plus matching predicted XIs from Evening Standard (Dom Smith, 23 Dec) and Absolute Chelsea (Gerry Crisandy, 24 Dec). Seen 8:20 AM CT 24 Dec.",
     "lineupNote": null,
-    "lastUpdated": "December 22, 2026",
+    "lastUpdated": "December 24, 2026",
     "lineupConfirmedAt": null,
     "lastBriefingSent": null,
     "competition": "Premier League",
     "roundLabel": "Matchweek 17",
-    "researchLog": "22 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass. Token OK to 2027-05-30. Scheduler: nothing within 48h.\n\n**Date corrected: Sun 27 Dec, not Sat 26 Dec.** Three readings agree: Chelsea FC 'Christmas and New Year fixture schedule' article (via search summary; the club pages sit behind a login redirect), Fox Sports match page (URL and title 'Dec 27 2026'), and ESPN match page gameId 401878736 ('2:00 PM, December 27, 2026', UK time; the ESPN fixtures page shows 9:00 AM, i.e. Eastern). Sportbusy and one search summary still carry the original Boxing Day 3pm slot, which is stale. This confirms the GW16 run's flag.\n\n**US channel: USA Network.** Sports Media Watch (Sun 27 Dec, 9:00 am ET, USA Network) and World Soccer Talk (09:00 AM ET, USA Network and Telemundo). Live Soccer TV 403'd. The NBC schedule page rendered navigation only.\n\n**Odds: DraftKings via ESPN match page** (gameId 401878736): Chelsea -160 (opened about -130), Draw +330 (opened +300), Coventry +370. Total 106.1%; with the margin removed, 58 / 22 / 20. Cross-checks: OddsPortal best prices across US books 1.66 / 4.40 / 4.75 (Fanatics, FanDuel, bet365 US), about 58 / 22 / 20 with the margin removed; Polymarket 60 / 22 / 20 (thin, $2.2K volume). Three readings within 2 points. Oddschecker and Oddspedia 403'd.\n\n**XI not projected.** At 5 days out the pre-match presser has not happened (expect Thu 24 or Fri 25 Dec, around Christmas). Team-news searches were deliberately not run this pass, because coverage the day after GW16 carries that match's events. **Next pass: the Alonso presser is the basis for the projection.**\n\n**Flags for later runs.**\n- GW19 Newcastle: fixtures.json has Sat 2 Jan, but ESPN and World Soccer Talk show **Sun 3 Jan, 9:00 AM ET**. Verify before prepping.\n- GW18 Ipswich: Wed 30 Dec, 3:15 PM ET (2:15 PM CT), on **Peacock/NBCSN, not USA Network** (Sports Media Watch, World Soccer Talk).\n- FA Cup R3 v Manchester United: the ESPN fixtures-page read described it as at Manchester United on Sun 10 Jan on ESPN+, while fixtures.json has Stamford Bridge, 9 Jan. Unverified secondhand reading; check the venue against the FA draw before prepping. ESPN holds US FA Cup rights (ESPN+).",
+    "researchLog": "24 Dec 2026, 8:20 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. Scheduler: nothing within 48h yet.\n\n**XI projected.** Basis: Alonso's Wed 23 Dec presser, read via Sports Mole (Darren Plant, 23 Dec 14:27), Absolute Chelsea/Roundtable on Yahoo (Matt Debono, 23 Dec) and All Out Soccer on Yahoo (Truelove and Vincent, 23 Dec, quotes via football.london). Two dated predicted XIs agree player for player: Evening Standard (Dom Smith, 23 Dec 15:19 UTC) and Absolute Chelsea (Gerry Crisandy, 24 Dec 10:42 UTC). All name Alonso, so this is the current season. The Sports Mole body text says 'on Boxing Day', but its header gives 27 Dec 2pm, so that's a copy error.\n\n**Spoiler handling.** Colwill's absence is worded as 'unavailable' on the page, with no reason given, because the reason would reveal a GW16 in-match event. GW16 search summaries carried that match's events and result, and neither was recorded.\n\n**Not read.** chelseafc.com team-news article (login redirect) and Squawka preview (403). A footballdream/Squawka-style search summary gave 'Welbeck, or João Pedro if fit', which looks recycled from GW16 previews and wasn't used.\n\nStats reused from earlier entries: Acheampong (GW3/7-9), Lacroix (GW3+), João Pedro (GW6/7). Still on 2025-26 labels per the stats-switch hold.\n\n22 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass. Token OK to 2027-05-30. Scheduler: nothing within 48h.\n\n**Date corrected: Sun 27 Dec, not Sat 26 Dec.** Three readings agree: Chelsea FC 'Christmas and New Year fixture schedule' article (via search summary; the club pages sit behind a login redirect), Fox Sports match page (URL and title 'Dec 27 2026'), and ESPN match page gameId 401878736 ('2:00 PM, December 27, 2026', UK time; the ESPN fixtures page shows 9:00 AM, i.e. Eastern). Sportbusy and one search summary still carry the original Boxing Day 3pm slot, which is stale. This confirms the GW16 run's flag.\n\n**US channel: USA Network.** Sports Media Watch (Sun 27 Dec, 9:00 am ET, USA Network) and World Soccer Talk (09:00 AM ET, USA Network and Telemundo). Live Soccer TV 403'd. The NBC schedule page rendered navigation only.\n\n**Odds: DraftKings via ESPN match page** (gameId 401878736): Chelsea -160 (opened about -130), Draw +330 (opened +300), Coventry +370. Total 106.1%; with the margin removed, 58 / 22 / 20. Cross-checks: OddsPortal best prices across US books 1.66 / 4.40 / 4.75 (Fanatics, FanDuel, bet365 US), about 58 / 22 / 20 with the margin removed; Polymarket 60 / 22 / 20 (thin, $2.2K volume). Three readings within 2 points. Oddschecker and Oddspedia 403'd.\n\n**XI not projected.** At 5 days out the pre-match presser has not happened (expect Thu 24 or Fri 25 Dec, around Christmas). Team-news searches were deliberately not run this pass, because coverage the day after GW16 carries that match's events. **Next pass: the Alonso presser is the basis for the projection.**\n\n**Flags for later runs.**\n- GW19 Newcastle: fixtures.json has Sat 2 Jan, but ESPN and World Soccer Talk show **Sun 3 Jan, 9:00 AM ET**. Verify before prepping.\n- GW18 Ipswich: Wed 30 Dec, 3:15 PM ET (2:15 PM CT), on **Peacock/NBCSN, not USA Network** (Sports Media Watch, World Soccer Talk).\n- FA Cup R3 v Manchester United: the ESPN fixtures-page read described it as at Manchester United on Sun 10 Jan on ESPN+, while fixtures.json has Stamford Bridge, 9 Jan. Unverified secondhand reading; check the venue against the FA draw before prepping. ESPN holds US FA Cup rights (ESPN+).",
     "lineupSubs": [],
     "fairChe": 58,
     "fairDraw": 22,
-    "fairOpp": 20
+    "fairOpp": 20,
+    "reportTeamNews": "**Levi Colwill** is unavailable for Coventry. Every outlet reading Wednesday's presser lists him out.\n\n**Reece James** (knee) and **Jorrel Hato** (back) will not be back until after the festive period. Alonso said \"they are doing better, but they still need some time, and probably we will not expect them for the 27th.\" **Aarón Anselmino** and **Emmanuel Emegha** (hamstring) are also out.\n\n**João Pedro** is the big call. Alonso said \"we will check, and probably on Saturday we will decide everything\", adding that \"he was feeling fine\". **Jamie Gittens** is still being assessed after a setback.\n\n**Cole Palmer** trained normally and is expected to start. Alonso said \"He is okay... He has trained okay.\" **Maxence Lacroix** is reported fit after his hamstring problem.",
+    "reportTactical": "Expect Alonso's **4-2-3-1**: **Martínez**; **Palestra**, **Acheampong**, **Lacroix**, **Chavarría**; **Caicedo** and **Lavia**; **Rogers**, **Palmer** and **Neto** behind **João Pedro**.\n\nThe forced change is at centre-back, where **Lacroix** partners **Acheampong**. **Wesley Fofana** is available but reported out of favour, and Caicedo dropping into defence is described as a last resort.\n\n**This is a projection.** Both previews name the same eleven but don't agree on which side Rogers and Neto play. If João Pedro is not cleared to start, **Danny Welbeck** is the likeliest swap. **Malo Gusto** is the alternative at right-back.",
+    "reportWatch": "**Whether João Pedro starts.** Alonso is deciding on Saturday. Starting him would be his first start since his October injury.\n\n**The Lacroix–Acheampong pairing** against a newly promoted Coventry side playing at home in front of their own crowd, in the first league meeting between the clubs in 25 years.\n\n**Chavarría's workload** at left-back, with Ipswich away three days later on Wednesday. Gusto, Palestra and Valentin Barco are the cover."
   },
   {
     "gw": 18,
