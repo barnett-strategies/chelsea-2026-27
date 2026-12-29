@@ -1776,21 +1776,81 @@
     "oddsDraw": "+330",
     "oddsOpp": "+350",
     "notes": "Wednesday-night game at Portman Road, 8:15 PM UK, which is 2:15 PM Central / 3:15 PM Eastern. Chelsea's last match of the calendar year, three days after Coventry, against another newly promoted side. Chelsea are clear favourites in the market.",
-    "lineupStatus": "unknown",
-    "lineupXI": [],
-    "lineupSource": null,
+    "lineupStatus": "projected",
+    "lineupXI": [
+      {
+        "pos": "GK",
+        "name": "Emiliano Martínez",
+        "stat": "95 saves, 32 apps (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "RB",
+        "name": "Malo Gusto",
+        "stat": "48 apps, 4 assists (2025-26, Chelsea)"
+      },
+      {
+        "pos": "CB",
+        "name": "Josh Acheampong",
+        "stat": "30 apps, 2 goals (2025-26, Chelsea)"
+      },
+      {
+        "pos": "CB",
+        "name": "Levi Colwill",
+        "stat": "4 apps (2025-26, Chelsea) — ACL layoff"
+      },
+      {
+        "pos": "LB",
+        "name": "Pep Chavarría",
+        "stat": "33 La Liga apps, 2 assists (2025-26, Rayo Vallecano)"
+      },
+      {
+        "pos": "CM",
+        "name": "Moisés Caicedo",
+        "stat": "76 tackles, 33 apps (2025-26, Chelsea, PL)"
+      },
+      {
+        "pos": "CM",
+        "name": "Roméo Lavia",
+        "stat": "12 apps, 4 starts (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Morgan Rogers",
+        "stat": "10 goals, 6 assists (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "AM",
+        "name": "Cole Palmer",
+        "stat": "10 goals, 1 assist (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Pedro Neto",
+        "stat": "5 goals, 6 assists (2025-26, Chelsea)"
+      },
+      {
+        "pos": "ST",
+        "name": "João Pedro",
+        "stat": "15 goals, 5 assists (2025-26, Chelsea, PL)"
+      }
+    ],
+    "lineupSource": "Projection, not a team sheet: Alonso's post-Coventry comments (Dave.Sport, 27 Dec), Sports Mole and Starting11 availability lists, read 28 Dec 6:00 PM CT. Pre-Ipswich presser not yet held.",
     "lineupNote": null,
-    "lastUpdated": "December 27, 2026",
+    "lastUpdated": "December 28, 2026",
     "lineupConfirmedAt": null,
     "lastBriefingSent": "2026-12-27",
     "competition": "Premier League",
     "roundLabel": "Matchweek 18",
-    "researchLog": "27 Dec 2026, 6:00 PM CT (Mac clock **CST**, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. Scheduler: nothing within 48h yet. Briefing already sent this morning, not resent.\n\n**US channel pinned: Peacock (streaming only).** NBC Sports' festive-fixtures guide by Joe Prince-Wright, published 26 Dec 2026 8:03 AM (covers 2026-27; run dated 19 Dec 2026 to 3 Jan 2027), Matchweek 18, Wednesday 30 December, times in Eastern: '3:15pm: Ipswich Town v Chelsea — Watch live on Peacock'. Lines for televised games on that page name the channel (e.g. 'Aston Villa v Liverpool — USA'), so no NBCSN/USA. The time also confirms the 3:15 PM ET kickoff. The morning briefing said 'NBCSN/Peacock'; the NBCSN half is superseded. **Matchday pass: recheck the guide in case NBC moves the game onto TV late.** Prior-season trap: the same author's 'festive fixtures preview' article (1 Jan 2026) is 2025-26 and doesn't list this game.\n\n**XI still not projected.** Alonso's pre-Ipswich presser is expected Mon 28 / Tue 29 Dec. Odds not rechecked.\n\n27 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. Scheduler: nothing within 48h yet. **Briefing sent** to both numbers (exit 0 each, 8:00 AM CT). It said the XI projection waits on the presser.\n\n**US channel still not pinned.** LiveSoccerTV's US listing says Peacock and NBCSN (plus fubo, which carries NBCSN), the same as FOX's 'NBCS'. NBC's pressbox release for the 30 Dec games was not found yet. Search results returned the 30 Dec **2025** release (Arsenal v Villa, Peacock/NBCSN). That's a prior-season trap. Field left as 'not yet confirmed by NBC'. **Next pass: look for NBC's weekly release, usually out around Mon 28 Dec.**\n\n**XI not projected.** GW17 kicked off at 8:00 AM CT, as this pass ran. Alonso's pre-Ipswich presser is expected Mon 28 / Tue 29 Dec. Odds left as recorded on 26 Dec.\n\n26 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 4 days out. Token OK to 2027-05-30. No briefing yet: it goes out at 2-3 days out (28 or 29 Dec).\n\n**Kickoff: Wed 30 Dec, 20:15 UK = 2:15 PM CT / 3:15 PM ET.** ESPN match page gameId 401879189 ('8:15 PM, December 30, 2026', Portman Road; the title says Dec 30, 2026, so this season) and the ESPN Chelsea fixtures page (3:15 PM, Eastern). FOX Sports match page 891242 ('Dec 30 at 8:15 PM on NBCS', UK time). A search summary of the Chelsea FC fixture-schedule article also gave 8.15pm. OddsPortal shows 22:15, which looks like a different time zone and wasn't used.\n\n**US channel not confirmed.** FOX lists 'NBCS'. The Sports Media Watch/World Soccer Talk search summary gave 'NBC, NBCSN or Peacock'. ESPN's TV column is blank. NBC's midweek press releases this season use 'Peacock and NBCSN'. **Next pass: look for the NBC Sports pressbox release for the 30 Dec games and pin the channel.** The NBC Sports 'how to watch Ipswich vs Chelsea' article is from 30 Dec 2024 (Peacock, 2:45 PM ET). That's a prior-season trap, so ignore it.\n\n**Odds: DraftKings via ESPN match page**: Chelsea -150 (opened -150), Draw +330 (opened +320), Ipswich +350. Implied total 105.5%; with the margin removed, 57 / 22 / 21. Cross-checks: FOX Sports Chelsea -155 / Ipswich +347 (no draw shown, book not named); OddsPortal 1.66 / 4.30 / 4.50 (from a fetch-tool summary, lower confidence), about 57 / 22 / 21. Three readings converge. Chelsea FC article 302'd to login. Legion Report 403'd.\n\n**XI not projected.** Alonso's pre-Ipswich presser will be around Mon 28 / Tue 29 Dec, after Coventry. **Next pass: that presser is the basis.** Coverage after GW17 will carry that match's events, so read availability without recording why anyone is missing.",
+    "researchLog": "28 Dec 2026, 6:00 PM CT (Mac clock **CST**, checked with `date`), PREP pass, 2 days out. Token OK to 2027-05-30. T-55/T-40 checks armed for Wed 1:20 / 1:35 PM CT. Briefing already sent 27 Dec, not resent. Channel (Peacock) and odds left as recorded.\n\n**XI projected for the first time.** Basis: Alonso's post-Coventry comments (João Pedro knee, too early to tell, update before Ipswich; James and Hato back only after the festive period), Starting11 availability (out: Anselmino, James, Emegha, Hato, Gittens; doubtful: João Pedro), Sports Mole 21 Dec suspension-risk list. Colwill's ban was one match, so he returns. The Colwill/Lavia changes are inference from the Liverpool/City XIs and the 3-day turnaround. **Next pass: the pre-Ipswich presser (likely Tue 29 Dec) is the richest source. Re-project if João Pedro is ruled out.**\n\n**Sourcing traps this pass.** A WebSearch summary for 'predicted lineup' returned the 30 Dec **2024** XI (Sanchez, Nkunku, Madueke) as if current, so ignore it. The SI 'Ipswich confirmed team news' URL now 410s. Search summaries and the Dave.Sport headline for Alonso's comments carry post-match details from the last game. Don't quote headlines. Starting11's Ipswich press entry still names O'Neil, which is stale.\n\n27 Dec 2026, 6:00 PM CT (Mac clock **CST**, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. Scheduler: nothing within 48h yet. Briefing already sent this morning, not resent.\n\n**US channel pinned: Peacock (streaming only).** NBC Sports' festive-fixtures guide by Joe Prince-Wright, published 26 Dec 2026 8:03 AM (covers 2026-27; run dated 19 Dec 2026 to 3 Jan 2027), Matchweek 18, Wednesday 30 December, times in Eastern: '3:15pm: Ipswich Town v Chelsea — Watch live on Peacock'. Lines for televised games on that page name the channel (e.g. 'Aston Villa v Liverpool — USA'), so no NBCSN/USA. The time also confirms the 3:15 PM ET kickoff. The morning briefing said 'NBCSN/Peacock'; the NBCSN half is superseded. **Matchday pass: recheck the guide in case NBC moves the game onto TV late.** Prior-season trap: the same author's 'festive fixtures preview' article (1 Jan 2026) is 2025-26 and doesn't list this game.\n\n**XI still not projected.** Alonso's pre-Ipswich presser is expected Mon 28 / Tue 29 Dec. Odds not rechecked.\n\n27 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. Scheduler: nothing within 48h yet. **Briefing sent** to both numbers (exit 0 each, 8:00 AM CT). It said the XI projection waits on the presser.\n\n**US channel still not pinned.** LiveSoccerTV's US listing says Peacock and NBCSN (plus fubo, which carries NBCSN), the same as FOX's 'NBCS'. NBC's pressbox release for the 30 Dec games was not found yet. Search results returned the 30 Dec **2025** release (Arsenal v Villa, Peacock/NBCSN). That's a prior-season trap. Field left as 'not yet confirmed by NBC'. **Next pass: look for NBC's weekly release, usually out around Mon 28 Dec.**\n\n**XI not projected.** GW17 kicked off at 8:00 AM CT, as this pass ran. Alonso's pre-Ipswich presser is expected Mon 28 / Tue 29 Dec. Odds left as recorded on 26 Dec.\n\n26 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 4 days out. Token OK to 2027-05-30. No briefing yet: it goes out at 2-3 days out (28 or 29 Dec).\n\n**Kickoff: Wed 30 Dec, 20:15 UK = 2:15 PM CT / 3:15 PM ET.** ESPN match page gameId 401879189 ('8:15 PM, December 30, 2026', Portman Road; the title says Dec 30, 2026, so this season) and the ESPN Chelsea fixtures page (3:15 PM, Eastern). FOX Sports match page 891242 ('Dec 30 at 8:15 PM on NBCS', UK time). A search summary of the Chelsea FC fixture-schedule article also gave 8.15pm. OddsPortal shows 22:15, which looks like a different time zone and wasn't used.\n\n**US channel not confirmed.** FOX lists 'NBCS'. The Sports Media Watch/World Soccer Talk search summary gave 'NBC, NBCSN or Peacock'. ESPN's TV column is blank. NBC's midweek press releases this season use 'Peacock and NBCSN'. **Next pass: look for the NBC Sports pressbox release for the 30 Dec games and pin the channel.** The NBC Sports 'how to watch Ipswich vs Chelsea' article is from 30 Dec 2024 (Peacock, 2:45 PM ET). That's a prior-season trap, so ignore it.\n\n**Odds: DraftKings via ESPN match page**: Chelsea -150 (opened -150), Draw +330 (opened +320), Ipswich +350. Implied total 105.5%; with the margin removed, 57 / 22 / 21. Cross-checks: FOX Sports Chelsea -155 / Ipswich +347 (no draw shown, book not named); OddsPortal 1.66 / 4.30 / 4.50 (from a fetch-tool summary, lower confidence), about 57 / 22 / 21. Three readings converge. Chelsea FC article 302'd to login. Legion Report 403'd.\n\n**XI not projected.** Alonso's pre-Ipswich presser will be around Mon 28 / Tue 29 Dec, after Coventry. **Next pass: that presser is the basis.** Coverage after GW17 will carry that match's events, so read availability without recording why anyone is missing.",
     "lineupSubs": [],
     "fairChe": 57,
     "fairDraw": 22,
     "fairOpp": 21,
-    "broadcastConfirmed": true
+    "broadcastConfirmed": true,
+    "reportTeamNews": "**João Pedro** is the big doubt with a **knee problem**. Alonso said it was too early to tell and promised an update before the game. If he is not fit, **Danny Welbeck** is the like-for-like replacement.\n\n**Levi Colwill** is available again after his one-match suspension. **Reece James** and **Jorrel Hato** will not be back until after the festive period, and **Aarón Anselmino** and **Emmanuel Emegha** remain out.\n\n**Jamie Gittens** is listed as out with an ankle problem by Starting11, but he was on the Coventry bench, so treat that listing as unconfirmed.",
+    "reportTactical": "Expect the usual **4-2-3-1**. This is a guess built on Alonso's recent pattern, not on team news from the presser.\n\nTwo changes from Coventry look most likely. **Colwill** comes back in beside **Acheampong**, the pairing that started against Liverpool and Man City. **Lavia** returns next to **Caicedo**, with **Henderson** rested three days after starting.\n\nThe front four of **Rogers**, **Palmer** and **Neto** behind **João Pedro** has been Alonso's first choice whenever it is fit.",
+    "reportWatch": "**João Pedro's knee.** It is the one selection question that matters. Welbeck starting would be the tell.\n\n**Rotation with Newcastle on Saturday.** This is three games in seven days, so **Lacroix**, **Henderson** or **Quenda** could come in for players who started on Sunday.",
+    "reportChanges": null
   },
   {
     "gw": 19,
