@@ -1896,21 +1896,81 @@
     "oddsDraw": "+295",
     "oddsOpp": "+290",
     "notes": "Sunday-morning game at Stamford Bridge, 2:00 PM UK, which is 8:00 AM Central / 9:00 AM Eastern. Chelsea's first match of 2027, four days after the trip to Ipswich, and the first of two league meetings with Newcastle in six weeks.",
-    "lineupStatus": "unknown",
-    "lineupXI": [],
-    "lineupSource": null,
+    "lineupStatus": "projected",
+    "lineupXI": [
+      {
+        "pos": "GK",
+        "name": "Emiliano Martínez",
+        "stat": "95 saves, 32 apps (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "RB",
+        "name": "Malo Gusto",
+        "stat": "48 apps, 4 assists (2025-26, Chelsea)"
+      },
+      {
+        "pos": "CB",
+        "name": "Maxence Lacroix",
+        "stat": "35 apps (all starts), 11 clean sheets (2025-26, Crystal Palace)"
+      },
+      {
+        "pos": "CB",
+        "name": "Levi Colwill",
+        "stat": "4 apps (2025-26, Chelsea) — ACL layoff"
+      },
+      {
+        "pos": "LB",
+        "name": "Pep Chavarría",
+        "stat": "33 La Liga apps, 2 assists (2025-26, Rayo Vallecano)"
+      },
+      {
+        "pos": "CM",
+        "name": "Moisés Caicedo",
+        "stat": "76 tackles, 33 apps (2025-26, Chelsea, PL)"
+      },
+      {
+        "pos": "CM",
+        "name": "Roméo Lavia",
+        "stat": "12 apps, 4 starts (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Morgan Rogers",
+        "stat": "10 goals, 6 assists (2025-26, Aston Villa)"
+      },
+      {
+        "pos": "AM",
+        "name": "Cole Palmer",
+        "stat": "10 goals, 1 assist (2025-26, Chelsea)"
+      },
+      {
+        "pos": "AM",
+        "name": "Pedro Neto",
+        "stat": "5 goals, 6 assists (2025-26, Chelsea)"
+      },
+      {
+        "pos": "ST",
+        "name": "João Pedro",
+        "stat": "15 goals, 5 assists (2025-26, Chelsea, PL)"
+      }
+    ],
+    "lineupSource": "Projection by this site, 31 Dec 8:00 AM CT: the pre-match Ipswich team sheet (ESPN) with João Pedro back up front. Pre-presser guess.",
     "lineupNote": null,
-    "lastUpdated": "December 30, 2026",
+    "lastUpdated": "December 31, 2026",
     "lineupConfirmedAt": null,
     "lastBriefingSent": null,
     "competition": "Premier League",
     "roundLabel": "Matchweek 19",
-    "researchLog": "30 Dec 8:00 AM CT: odds recorded from DraftKings via Gainblers (-120 / +295 / +290, page dated to the 2026/27 season, 3 Jan 09:00 ET). Corroborated by Stats Insider decimal 1.80 / 3.90 / 3.90 (updated 30 Dec) and OddsPortal best prices 1.86 / 4.00 / 3.90 (from a fetch summary, lower confidence). GidStats de-vigged 52/24/24 matches Gainblers exactly, so likely the same feed, not independent. An earlier search snippet showed DraftKings at +290 draw / +285 Newcastle, a small drift. Oddspedia 403.\n\n30 Dec: no projected XI yet. GW18 at Ipswich is tonight and the Newcastle presser hasn't happened, so any XI now would be a guess on a guess. Search results for Chelsea v Newcastle team news are dominated by the March 2026 meeting (Estevao/Gittens hamstrings, Sanchez recall), which is last season, so ignore them. Gainblers lists Joao Pedro among absentees; check against the presser.\n\n29 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 5 days out. Briefing not yet due: it goes out at 2-3 days out (31 Dec or 1 Jan).\n\n**Date moved from the Sat 2 Jan placeholder to Sun 3 Jan, 14:00 UK = 8:00 AM CT / 9:00 AM ET.** Four sources agree: ESPN Chelsea and Newcastle 2026-27 fixtures pages ('Sun, Jan 3', '9:00 AM', gameId 401879183, URL newcastle-united-chelsea), NBC Sports 2026-27 schedule page (published 28 Dec 2026), Sports Media Watch 2026-27 schedule, The Sports Cast (28 Dec). Trap: ESPN gameId 401879141 is the reverse fixture on 10 Feb, not this one. A dongqiudi/newcastle-unitednews page still shows the old 2 Jan, 15:00 placeholder.\n\n**US channel: USA Network.** NBC Sports schedule page, Matchweek 19, Sunday 3 January: '9am: Chelsea v Newcastle United — USA — Watch on USA'. The Sports Cast agrees and adds Universo for Spanish. Sports Media Watch still shows its generic placeholder.\n\n**Odds: none yet.** ESPN, NBC and the others show no line. **Next pass: odds from the ESPN match page (DraftKings), OddsPortal and Polymarket, then the XI after Ipswich.**",
+    "researchLog": "31 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 3 days out. Token OK to 2027-05-30. Scheduler: nothing within 48h yet. Kickoff, channel and odds left as recorded.\n\n**XI projected for the first time.** Basis: the pre-match Ipswich team sheet (João Pedro fit for the bench, Welbeck out of the 20 unexplained), plus four days' rest. João Pedro replaces Ezenwata; the other 10 carried over. footballdream.in's GW19 predicted XI (aggregator, low confidence) also starts João Pedro but has Acheampong for Lacroix. britbrief calls João Pedro a doubt, but that piece was written before the Ipswich team sheet. **Next pass: Alonso's pre-Newcastle presser (likely Fri 1 / Sat 2 Jan) is the richest source. Re-project on it, and check whether Reece James is back in the squad.**\n\n**Sourcing traps this pass.** The WebSearch summary for the João Pedro injury query printed a past match's scoreline in its text. Don't quote it. Results for this fixture are full of the 20 Dec 2025 and 14 Mar 2026 meetings (Rosenior era). Ignore them. newcastleunited.com's match URL still carries the old 20270102 placeholder date.\n\n30 Dec 8:00 AM CT: odds recorded from DraftKings via Gainblers (-120 / +295 / +290, page dated to the 2026/27 season, 3 Jan 09:00 ET). Corroborated by Stats Insider decimal 1.80 / 3.90 / 3.90 (updated 30 Dec) and OddsPortal best prices 1.86 / 4.00 / 3.90 (from a fetch summary, lower confidence). GidStats de-vigged 52/24/24 matches Gainblers exactly, so likely the same feed, not independent. An earlier search snippet showed DraftKings at +290 draw / +285 Newcastle, a small drift. Oddspedia 403.\n\n30 Dec: no projected XI yet. GW18 at Ipswich is tonight and the Newcastle presser hasn't happened, so any XI now would be a guess on a guess. Search results for Chelsea v Newcastle team news are dominated by the March 2026 meeting (Estevao/Gittens hamstrings, Sanchez recall), which is last season, so ignore them. Gainblers lists Joao Pedro among absentees; check against the presser.\n\n29 Dec 2026, 8:00 AM CT (Mac clock **CST**, checked with `date`), PREP pass, 5 days out. Briefing not yet due: it goes out at 2-3 days out (31 Dec or 1 Jan).\n\n**Date moved from the Sat 2 Jan placeholder to Sun 3 Jan, 14:00 UK = 8:00 AM CT / 9:00 AM ET.** Four sources agree: ESPN Chelsea and Newcastle 2026-27 fixtures pages ('Sun, Jan 3', '9:00 AM', gameId 401879183, URL newcastle-united-chelsea), NBC Sports 2026-27 schedule page (published 28 Dec 2026), Sports Media Watch 2026-27 schedule, The Sports Cast (28 Dec). Trap: ESPN gameId 401879141 is the reverse fixture on 10 Feb, not this one. A dongqiudi/newcastle-unitednews page still shows the old 2 Jan, 15:00 placeholder.\n\n**US channel: USA Network.** NBC Sports schedule page, Matchweek 19, Sunday 3 January: '9am: Chelsea v Newcastle United — USA — Watch on USA'. The Sports Cast agrees and adds Universo for Spanish. Sports Media Watch still shows its generic placeholder.\n\n**Odds: none yet.** ESPN, NBC and the others show no line. **Next pass: odds from the ESPN match page (DraftKings), OddsPortal and Polymarket, then the XI after Ipswich.**",
     "lineupSubs": [],
     "broadcastConfirmed": true,
     "fairChe": 52,
     "fairDraw": 24,
-    "fairOpp": 24
+    "fairOpp": 24,
+    "reportTeamNews": "**João Pedro** was on the bench for Ipswich after Monday's knee scan, so he was fit enough to be named. With four days' rest he is projected to start. Treat that as the biggest open question until Alonso's pre-match presser.\n\n**Reece James**, **Jorrel Hato**, **Aarón Anselmino** and **Emmanuel Emegha** were still out at the last report. James was expected back in early January, so Newcastle is the first game where he could reappear.\n\n**Danny Welbeck** was left out of the Ipswich squad with no reason given. Until that's explained, don't count on him.",
+    "reportChanges": "",
+    "reportTactical": "Projected in the same shape Alonso picked at Ipswich: back four of **Gusto, Lacroix, Colwill, Chavarría**, **Caicedo** and **Lavia** holding, and **Rogers, Palmer, Neto** behind the striker.\n\nThree games in eight days could mean rotation. **Acheampong** and **Henderson** started at Coventry and are the obvious swaps if Alonso freshens up the middle.",
+    "reportWatch": "Whether **João Pedro** starts or **Ezenwata** keeps the shirt.\n\nCan the **Caicedo–Lavia** pair handle Newcastle's midfield running on short rest?\n\nThe market has this close, Chelsea only slight favourites at -120. It's the first of two meetings with Newcastle in six weeks."
   },
   {
     "gw": 20,
